@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!--Los Siguientes Comandos Sirven Para Agregar Titulos, Subtitulos y Comentarios a La Pagina-->
+    <h1>Jeison Castillo</h1>
+    <h2>Liceo Emilio Prud Homme</h2>
+    <h3>4to A</h3>
+    <p>Bienvenido a Mi Proyecto</p>
+    <P>Informatica</P>
+        <a href="https://www.google.com/" target="_blank">Buscar en Google</a>
+<a href="#contacto">Ir a Contacto</a>
+...
+<h2 id="Contacto">Contacto</h2>
+<img src="https://share.google/images/50iWyoheuchc.JGDPo" alt="Carta" width="250">
+<img src="imagenes/607877" alt="Levis" width="250">
+<!--Listas-->
+<ol>
+    <li>Pica Pollo</li>
+    <li>Pescado Frito</li>
+    <li>Paella</li>
+</ol>
+
+<ul>
+    <li>Jugar</li>
+    <li>Pasear</li>
+    <li>Ver Series</li>
+</ul>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Lenguaje De Marcado</dd>
+        <dt>CSS</dt>
+        <dd>Estilos En La WEB</dd>
+    </dl>
+
+    <!--Tablas-->
+    <table border="1">
+        <tr>
+            <th>Producto </th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+        </tr>
+
+        <tr>
+            <td>Guineo Maduro</td>
+            <td>5.00</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>Manzana Verde</td>
+            <td>25</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>Mango</td>
+            <td>25</td>
+            <td>1</td>
+        </tr>
+
+    </table>
+
+     <!--Ejercicio 5 Formulario-->
+        <label for="Nombre">Nombre</label>
+        <input type="text" id="Nombre" name="Nombre" placeholder="Escribe Tu Nombre" required><br>
+<!--Edad-->
+        <label for="Edad">Edad</label>
+        <input type="number" name="edad" id="edad" min="1" max="100" placeholder="Ingresa Tu Edad">
+<!--Genero-->
+<p>Genero:</p>
+<input type="radio" id="masc" name="Genero" value="Masculino">
+<label for="masc">Masculino</label>
+
+<input type="radio" id="masc" name="Genero" value="Femenino">
+<label for="masc">Femenino</label>
+</p>
+
+<label for="pais">Pais</label>
+<select id="pais" name="pais">
+<option value="RD">Republica Dominicana</option>
+<option value="MX">Mexico</option>
+<option value="US">Estados Unidos</option>
+</select><br>
+
+<label for="Comentarios">Comentarios</label><br>
+<textarea id="Comentarios" name="Comentarios" 
+rows="4" cols="40"></textarea><br>
+<input type="submit" value="Enviar"><br>
+
+<audio controls>
+    <source src="musica.mp3" type="audio/mpeg">
+    No Audio
+</audio>
+
+<video width="320" height="240" controls poster="image.jpj">
+    <source src="video.mp4" type="video/mp4">
+    <source src="video.webm" type="video/webm">
+    No Video
+</video>
+
+<iframe src="https://www.youtube.com/watch?v=HhGmUNlFy5c&list=RDHhGmUNlFy5c&start_radio=1"
+width="400" height="315" allowfullscreen></iframe>
+
+<video src="video.mp4" autoplay loop muted controls>
+
+</video>
+
+<header>
+    <h1>Mi Sitio Web</h1>
+    
+</header>
+   <nav>
+    <a href="Inicia">Inicio</a>
+   </nav>
+
+   <main>
+    <section id="articulos">
+        <article>
+            <h2>Articulo 1</h2>
+            <p>Texto Del Articulo</p>
+            <mark>Attac On Titan</mark>
+            <figure>
+                <img src="607877" alt="Levi" width="150">
+                <figcaption>Imagen Ilustrativa</figcaption>
+            </figure>
+            <p>Publicado El<time datetime="30-08-2025"> 30 De Agosto Del 2025
+            </time></p>
+        </article>
+    </section>
+    <aside>
+        <h3>Noticias Breves</h3>
+        <ul>
+            <li>Evento Proximo</li>
+            <li>Tip Del Dia</li>
+        </ul>
+    </aside>
+   </main>
+   <footer>
+    <p>© 2025 Mi Sitio Web</p>
+   </footer>
+
+   <p id="intro">Bienvenido a Mi Sitio Web</p>
+   <h2 class="Titulo-Principal">Seccion Principal</h2>
+   <a href="https://www.google.com/?gfe_rd=cr&ei=qU87Wbm9CIfLXuO-tMAL"
+   title="Ir a Google" style="color:red;">Visitar Google</a>
+</body>
+</html>

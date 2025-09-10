@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Piedra, Papel o Tijeras</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Vamos a Jugar</h1> 
+  <h2>Piedra, Papel o Tijeras</h2> 
+
+  <div id="form-nombre">
+    <label for="nombreJugador">Ingresa tu nombre:</label><br>
+    <input type="text" id="nombreJugador" placeholder="Tu nombre aquí" />
+    <button onclick="comenzarJuego()">Empezar</button>
+  </div>
+
+  <div id="juego" style="display:none;">
+    <div class="botones">
+      <button onclick="jugar('piedra')">🪨 Piedra</button>
+      <button onclick="jugar('papel')">📄 Papel</button>
+      <button onclick="jugar('tijeras')">✂️ Tijeras</button>
+    </div>
+  </div>
+
+  <div id="resultado"></div>
+  <div id="resultado"></div>
+
+<div id="score" style="font-weight: bold; margin-top: 20px;">Score - Jugador: 0 | Máquina: 0</div>
+
+<button id="btnReiniciar" style="display:none; margin-top: 15px;" onclick="reiniciarJuego()">Reiniciar Juego</button>
+
+
+  <script src="script.js"></script>
+</body>

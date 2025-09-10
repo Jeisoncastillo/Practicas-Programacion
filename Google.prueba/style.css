@@ -1,0 +1,69 @@
+body{
+   font-family: 'Times New Roman', Times, serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   font-size: xx-large;
+   text-align: center;
+
+}
+
+.entrada{
+   text-align: center;
+}
+
+.input{
+   width: 450px;
+   border-radius: 10px;
+   height: 30px;
+}
+
+.boton{
+   cursor: pointer;
+   width: 100px;
+
+}
+
+.parrafo{
+   font-size: small;
+   top: 10px;
+   position: absolute;
+   right: 0%;
+}
+
+.parrafo2{
+   font-size: small;
+   position: absolute;
+   right: 0%;
+   top: 25px;
+}
+
+.info{
+   font-family: 'Times New Roman', Times, serif;
+   text-align: end;
+   position:fixed;
+   bottom: 0;
+   left: 0%;
+   font-size:medium;
+}
+
+.menu{
+   position: absolute;
+   top: 0%;
+   right: 1pc;
+   cursor: pointer;
+   font-size: medium;
+   margin-top: 2%;
+  
+}
+
+.g1{
+display:inline-flex;
+text-decoration-line:underline;
+}
+
+.g2{
+   text-decoration:underline;
+}
+
